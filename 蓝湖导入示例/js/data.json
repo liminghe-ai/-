@@ -1,0 +1,27 @@
+// 充电桩运营管理平台 - 示例数据
+window.appData = {
+  stations: [
+    { name: "朝阳区望京SOHO充电站", address: "北京市朝阳区望京街10号", count: 24, status: "online" },
+    { name: "海淀区中关村充电站", address: "北京市海淀区中关村大街27号", count: 16, status: "online" },
+    { name: "浦东新区陆家嘴充电站", address: "上海市浦东新区陆家嘴环路958号", count: 32, status: "online" },
+    { name: "南山区科技园充电站", address: "深圳市南山区科技南路18号", count: 20, status: "offline" },
+    { name: "天河区珠江新城充电站", address: "广州市天河区华夏路30号", count: 12, status: "online" },
+    { name: "西湖区未来科技城充电站", address: "杭州市西湖区文一西路998号", count: 8, status: "online" }
+  ],
+  orders: [
+    { id: "DD20260728001", user: "张先生", station: "望京SOHO", amount: "¥45.20", time: "2026-07-28 14:30", status: "completed" },
+    { id: "DD20260728002", user: "李女士", station: "中关村", amount: "¥32.80", time: "2026-07-28 13:15", status: "charging" },
+    { id: "DD20260728003", user: "王先生", station: "陆家嘴", amount: "¥58.00", time: "2026-07-28 12:00", status: "completed" },
+    { id: "DD20260728004", user: "赵女士", station: "科技园", amount: "¥21.50", time: "2026-07-28 11:20", status: "completed" },
+    { id: "DD20260728005", user: "刘先生", station: "珠江新城", amount: "¥67.30", time: "2026-07-28 10:05", status: "completed" }
+  ],
+  chartData: [
+    { day: "7/21", value: 10240 },
+    { day: "7/22", value: 11580 },
+    { day: "7/23", value: 9860 },
+    { day: "7/24", value: 13420 },
+    { day: "7/25", value: 12100 },
+    { day: "7/26", value: 10980 },
+    { day: "7/27", value: 12846 }
+  ]
+};
